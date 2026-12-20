@@ -6,6 +6,11 @@ Linux'ta hiçbir uygulamayı kapatmadan RAM'i boşaltın. **LinMemoryCleaner**, 
 
 > Resmi olmayan bir projedir, Windows Memory Cleaner ile bağlantısı yoktur ve onun kodunu içermez.
 
+<p align="center">
+  <img src="docs/screenshot-main.png" width="420" alt="LinMemoryCleaner ana pencere">
+  <img src="docs/screenshot-about.png" width="420" alt="LinMemoryCleaner Hakkında penceresi">
+</p>
+
 ## Özellikler
 
 - **Bellek alanları**, her biri açılıp kapatılabilir:

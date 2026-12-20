@@ -6,6 +6,11 @@
 
 > 非官方项目，与 Windows Memory Cleaner 无关，不包含其任何代码。
 
+<p align="center">
+  <img src="docs/screenshot-main.png" width="420" alt="LinMemoryCleaner 主窗口">
+  <img src="docs/screenshot-about.png" width="420" alt="LinMemoryCleaner 关于窗口">
+</p>
+
 ## 功能
 
 - **内存区域**，每项都可单独开关：

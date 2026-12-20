@@ -6,6 +6,11 @@ Libere RAM no Linux sem fechar nenhum aplicativo. **LinMemoryCleaner** é um lim
 
 > Projeto não oficial, sem ligação com o Windows Memory Cleaner. Não contém nenhum código dele.
 
+<p align="center">
+  <img src="docs/screenshot-main.png" width="420" alt="Janela principal do LinMemoryCleaner">
+  <img src="docs/screenshot-about.png" width="420" alt="Janela Sobre do LinMemoryCleaner">
+</p>
+
 ## Recursos
 
 - **Áreas de memória**, cada uma pode ser ativada ou desativada:

@@ -6,6 +6,11 @@
 
 > 非公式プロジェクトであり、Windows Memory Cleaner とは関係がなく、そのコードも含みません。
 
+<p align="center">
+  <img src="docs/screenshot-main.png" width="420" alt="LinMemoryCleaner メインウィンドウ">
+  <img src="docs/screenshot-about.png" width="420" alt="LinMemoryCleaner 情報ウィンドウ">
+</p>
+
 ## 機能
 
 - **メモリ領域**（それぞれオン/オフ可能）：

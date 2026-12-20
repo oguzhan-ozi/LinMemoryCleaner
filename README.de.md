@@ -6,6 +6,11 @@ RAM unter Linux freigeben, ohne eine Anwendung zu schließen. **LinMemoryCleaner
 
 > Inoffizielles Projekt ohne Verbindung zu Windows Memory Cleaner. Es enthält keinen Code davon.
 
+<p align="center">
+  <img src="docs/screenshot-main.png" width="420" alt="LinMemoryCleaner Hauptfenster">
+  <img src="docs/screenshot-about.png" width="420" alt="LinMemoryCleaner Info-Fenster">
+</p>
+
 ## Funktionen
 
 - **Speicherbereiche**, jeder einzeln ein- und ausschaltbar:

@@ -6,6 +6,11 @@
 
 > यह एक अनौपचारिक प्रोजेक्ट है, Windows Memory Cleaner से इसका कोई संबंध नहीं है और इसमें उसका कोई कोड नहीं है।
 
+<p align="center">
+  <img src="docs/screenshot-main.png" width="420" alt="LinMemoryCleaner मुख्य विंडो">
+  <img src="docs/screenshot-about.png" width="420" alt="LinMemoryCleaner परिचय विंडो">
+</p>
+
 ## सुविधाएँ
 
 - **मेमोरी क्षेत्र**, हर एक को चालू या बंद किया जा सकता है:
