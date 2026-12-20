@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+# Build output (packages are uploaded to GitHub Releases)
+dist/
+*.deb
+*.rpm
+*.AppImage
+
+# The original Windows Memory Cleaner binary is third-party software, never part of this repository
+*.exe
+
+.idea/
+.vscode/
+.DS_Store
+.claude/

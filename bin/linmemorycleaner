@@ -1,0 +1,7 @@
+#!/bin/sh
+# Finds the Python sources next to the install (../lib/linmemorycleaner) or in the source tree (../src).
+HERE="$(dirname "$(readlink -f "$0")")"
+for d in "$HERE/../lib/linmemorycleaner" "$HERE/../src"; do
+    [ -f "$d/linmemorycleaner.py" ] && exec python3 "$d/linmemorycleaner.py" "$@"
+done
+echo "linmemorycleaner: sources not found" >&2; exit 1
