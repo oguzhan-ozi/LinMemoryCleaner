@@ -23,6 +23,27 @@ Linux'ta hiçbir uygulamayı kapatmadan RAM'i boşaltın. **LinMemoryCleaner**, 
 
 ## Kurulum
 
+Paketleri [Releases](https://github.com/oguzhan-ozi/LinMemoryCleaner/releases/latest) sayfasından indirin.
+
+**Debian / Ubuntu / Mint**
+
+```bash
+sudo apt install ./linmemorycleaner_1.0.0_all.deb
+```
+
+**Fedora / openSUSE / RHEL**
+
+```bash
+sudo dnf install ./linmemorycleaner-1.0.0-1.noarch.rpm
+```
+
+**AppImage**
+
+```bash
+chmod +x LinMemoryCleaner-x86_64.AppImage
+./LinMemoryCleaner-x86_64.AppImage   # sistemde python3, PyGObject, GTK 4 ve libadwaita gerekir
+```
+
 **Kaynaktan çalıştırma**
 
 ```bash

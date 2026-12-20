@@ -23,6 +23,27 @@
 
 ## 安装
 
+从 [Releases](https://github.com/oguzhan-ozi/LinMemoryCleaner/releases/latest) 页面下载软件包。
+
+**Debian / Ubuntu / Mint**
+
+```bash
+sudo apt install ./linmemorycleaner_1.0.0_all.deb
+```
+
+**Fedora / openSUSE / RHEL**
+
+```bash
+sudo dnf install ./linmemorycleaner-1.0.0-1.noarch.rpm
+```
+
+**AppImage**
+
+```bash
+chmod +x LinMemoryCleaner-x86_64.AppImage
+./LinMemoryCleaner-x86_64.AppImage   # 系统中需要 python3、PyGObject、GTK 4 和 libadwaita
+```
+
 **从源码运行**
 
 ```bash

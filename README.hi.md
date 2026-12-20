@@ -23,6 +23,27 @@
 
 ## इंस्टॉलेशन
 
+[Releases](https://github.com/oguzhan-ozi/LinMemoryCleaner/releases/latest) पेज से पैकेज डाउनलोड करें।
+
+**Debian / Ubuntu / Mint**
+
+```bash
+sudo apt install ./linmemorycleaner_1.0.0_all.deb
+```
+
+**Fedora / openSUSE / RHEL**
+
+```bash
+sudo dnf install ./linmemorycleaner-1.0.0-1.noarch.rpm
+```
+
+**AppImage**
+
+```bash
+chmod +x LinMemoryCleaner-x86_64.AppImage
+./LinMemoryCleaner-x86_64.AppImage   # सिस्टम पर python3, PyGObject, GTK 4 और libadwaita चाहिए
+```
+
 **सोर्स से चलाएँ**
 
 ```bash

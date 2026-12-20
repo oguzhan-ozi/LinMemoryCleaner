@@ -23,6 +23,27 @@ Libere RAM no Linux sem fechar nenhum aplicativo. **LinMemoryCleaner** é um lim
 
 ## Instalação
 
+Baixe os pacotes na página [Releases](https://github.com/oguzhan-ozi/LinMemoryCleaner/releases/latest).
+
+**Debian / Ubuntu / Mint**
+
+```bash
+sudo apt install ./linmemorycleaner_1.0.0_all.deb
+```
+
+**Fedora / openSUSE / RHEL**
+
+```bash
+sudo dnf install ./linmemorycleaner-1.0.0-1.noarch.rpm
+```
+
+**AppImage**
+
+```bash
+chmod +x LinMemoryCleaner-x86_64.AppImage
+./LinMemoryCleaner-x86_64.AppImage   # precisa de python3, PyGObject, GTK 4 e libadwaita no sistema
+```
+
 **Executar a partir do código-fonte**
 
 ```bash
